@@ -120,11 +120,11 @@ def house(floors):
 
 
 PROJECTS = {
-    'peru': ('PeruMeetsWorld', 'React', [globe(p) for p in (0, 15, 30, 45)]),
+    'casa': ('Nuestra casa', 'Three.js', [house(n) for n in (3, 4, 1, 2)]),
     'matrix': ('Matrix', 'JavaScript', [shop(4), shop(7), shop(7, True), shop(0)]),
     'veterinaria': ('Veterinaria Pariona', 'JavaScript', [icon((PAW, 0, 4)), icon((PAW, 0, 4), (PAW, 12, 0)), icon((PAW, 12, 0)), icon()]),
     'polleria': ('La Chacra', 'JavaScript', [icon((flame, 6, 0)) for flame in FLAMES]),
-    'casa': ('Nuestra casa', 'Three.js', [house(n) for n in (3, 4, 1, 2)]),
+    'peru': ('PeruMeetsWorld', 'React', [globe(p) for p in (0, 15, 30, 45)]),
 }
 
 

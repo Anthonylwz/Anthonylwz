@@ -5,14 +5,14 @@
 Pulsa un proyecto para abrirlo y verlo en movimiento.
 
 <details name="proyectos" open>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-peru-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-peru-light.svg" width="94%" align="middle" alt="PeruMeetsWorld"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-casa-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-casa-light.svg" width="94%" align="middle" alt="Nuestra casa"></picture></summary>
 <br>
 
-<a href="https://peru-meets-world.vercel.app"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/vista-peru.svg" width="100%" alt="Tres pantallas de PeruMeetsWorld. Pulsa para abrir el sitio."></a>
+<a href="https://casa-recuerdo.pages.dev/"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/vista-casa.svg" width="100%" alt="Tres pantallas de Nuestra casa. Pulsa para abrir el sitio."></a>
 
-Diario de viajes con un globo terráqueo en 3D, rutas de viaje y destinos visitados. En español e inglés. React, Three.js, Tailwind CSS y Motion.
+Recorrido en 3D por una casa de cuatro pisos: de día y de noche, piso por piso y por dentro. JavaScript, Three.js y Blender.
 
-<a href="https://peru-meets-world.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-light.svg" height="40" alt="Abrir el sitio"></picture></a> <a href="https://github.com/Anthonylwz/PeruMeetsWorld"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-repo-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-repo-light.svg" height="40" alt="Ver el código"></picture></a>
+<a href="https://casa-recuerdo.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-light.svg" height="40" alt="Abrir el sitio"></picture></a>
 
 </details>
 
@@ -53,14 +53,14 @@ Carta de una pollería con carrito y pedidos por WhatsApp. HTML, CSS y JavaScrip
 </details>
 
 <details name="proyectos">
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-casa-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-casa-light.svg" width="94%" align="middle" alt="Nuestra casa"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-peru-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-peru-light.svg" width="94%" align="middle" alt="PeruMeetsWorld"></picture></summary>
 <br>
 
-<a href="https://casa-recuerdo.pages.dev/"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/vista-casa.svg" width="100%" alt="Tres pantallas de Nuestra casa. Pulsa para abrir el sitio."></a>
+<a href="https://peru-meets-world.vercel.app"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/vista-peru.svg" width="100%" alt="Tres pantallas de PeruMeetsWorld. Pulsa para abrir el sitio."></a>
 
-Recorrido en 3D por una casa de cuatro pisos: de día y de noche, piso por piso y por dentro. JavaScript, Three.js y Blender.
+Diario de viajes con un globo terráqueo en 3D, rutas de viaje y destinos visitados. En español e inglés. React, Three.js, Tailwind CSS y Motion.
 
-<a href="https://casa-recuerdo.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-light.svg" height="40" alt="Abrir el sitio"></picture></a>
+<a href="https://peru-meets-world.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-light.svg" height="40" alt="Abrir el sitio"></picture></a> <a href="https://github.com/Anthonylwz/PeruMeetsWorld"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-repo-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-repo-light.svg" height="40" alt="Ver el código"></picture></a>
 
 </details>
 
