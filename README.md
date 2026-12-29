@@ -53,14 +53,14 @@ Carta de una pollería con carrito y pedidos por WhatsApp. HTML, CSS y JavaScrip
 </details>
 
 <details name="proyectos">
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-exportacion-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-exportacion-light.svg" width="94%" align="middle" alt="Exportaciones Peruanas"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-casa-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-casa-light.svg" width="94%" align="middle" alt="Nuestra casa"></picture></summary>
 <br>
 
-<a href="https://anthonylwz.github.io/exportacion/"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/vista-exportacion.svg" width="100%" alt="Tres pantallas de Exportaciones Peruanas. Pulsa para abrir el sitio."></a>
+<a href="https://casa-recuerdo.pages.dev/"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/vista-casa.svg" width="100%" alt="Tres pantallas de Nuestra casa. Pulsa para abrir el sitio."></a>
 
-Panel de exportaciones por sector (agro, minería y pesca) con indicadores, gráficos y reportes. JavaScript, Bootstrap y Chart.js.
+Recorrido en 3D por una casa de cuatro pisos: de día y de noche, piso por piso y por dentro. JavaScript, Three.js y Blender.
 
-<a href="https://anthonylwz.github.io/exportacion/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-light.svg" height="40" alt="Abrir el sitio"></picture></a> <a href="https://github.com/Anthonylwz/exportacion"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-repo-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-repo-light.svg" height="40" alt="Ver el código"></picture></a>
+<a href="https://casa-recuerdo.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-light.svg" height="40" alt="Abrir el sitio"></picture></a>
 
 </details>
 

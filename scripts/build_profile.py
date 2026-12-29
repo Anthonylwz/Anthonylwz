@@ -101,7 +101,6 @@ FLAMES = [
     ['.....#......', '.....##.....', '....###.....', '....####.#..', '...######...', '..########..', '.#####.####.', '.####...###.', '.###....###.', '..###..###..', '...######...'],
     ['............', '......##....', '.....###....', '.#..####....', '..#######...', '..########..', '.####..####.', '.###...####.', '.###....###.', '..###..###..', '...######...'],
 ]
-SHIP = ['....##.##.##...', '....##.##.##...', '...............', '.##.##.##.##...', '.##.##.##.##...', '###############', '.#############.', '..###########..']
 
 
 LOGO = ['#.....#', '##...##', '#.#.#.#', '#..#..#', '#.....#']
@@ -113,9 +112,11 @@ def shop(columns, underline=False):
     return icon((SCREEN, 4, 0), (logo, 8, 1), (['#######'] if underline else [], 8, 7))
 
 
-def sea(step):
-    waves = ''.join('##..'[(c + step) % 4] for c in range(ICON_COLS))
-    return icon((SHIP, 2 + step, 1 + step % 2), ([waves], 0, 11))
+def house(floors):
+    """La casa se levanta desde la calle: cada piso son dos filas y una losa."""
+    levels = [['#..##..##..#', '#..##..##..#']] * 3 + [['#.######...#', '#.######.#.#']]
+    lines = [line for level in levels for line in ['############'] + level]
+    return icon((lines[-3 * floors:], 6, ICON_ROWS - 3 * floors))
 
 
 PROJECTS = {
@@ -123,7 +124,7 @@ PROJECTS = {
     'matrix': ('Matrix', 'JavaScript', [shop(4), shop(7), shop(7, True), shop(0)]),
     'veterinaria': ('Veterinaria Pariona', 'JavaScript', [icon((PAW, 0, 4)), icon((PAW, 0, 4), (PAW, 12, 0)), icon((PAW, 12, 0)), icon()]),
     'polleria': ('La Chacra', 'JavaScript', [icon((flame, 6, 0)) for flame in FLAMES]),
-    'exportacion': ('Exportaciones Peruanas', 'Chart.js', [sea(n) for n in range(4)]),
+    'casa': ('Nuestra casa', 'Three.js', [house(n) for n in (3, 4, 1, 2)]),
 }
 
 
