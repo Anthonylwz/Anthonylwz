@@ -3,7 +3,6 @@ from __future__ import annotations
 
 from collections import Counter
 from datetime import datetime, timezone, timedelta
-from html import escape
 import json
 import os
 from pathlib import Path
@@ -15,12 +14,10 @@ from urllib.error import HTTPError, URLError
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = 'Anthonylwz'
 sys.path.insert(0, str(ROOT / 'scripts'))
-from profile_typography import svg_text
+from flipdot import THEMES, document
+from profile_typography import lettering
 
-# Quiet matte motion; no moving highlights or glowing beacons.
-MOTION_DECOR = """
-<defs><linearGradient id="metric-accent"><stop stop-color="#7cbfd7"/><stop offset=".55" stop-color="#91a9d8"/><stop offset="1" stop-color="#b1a0d0"/></linearGradient></defs>
-"""
+WIDTH, ROW, DISC = 840, 46, 24
 
 
 def fetch_public_repositories():
@@ -50,52 +47,37 @@ def fetch_public_repositories():
         page += 1
 
 
-def t(x, y, value, size=18, color='#edf4ff', weight='400', extra=''):
-    return svg_text(value, x, y, size, color, weight, extra)
-
-
-def render_counts(repo_count, languages, updated):
-    import math
-    total = sum(languages.values())
-    s = '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="216" viewBox="0 0 1200 216" role="img" aria-labelledby="title desc"><title id="title">Datos públicos de GitHub</title><desc id="desc">Repositorios propios y distribución del lenguaje principal por repositorio. No es una escala de dominio.</desc><style>.metric{animation:appear 1.2s ease-out both}.second{animation-delay:.18s}.slice{animation:appear 1.5s ease-out both}.halo{transform-origin:663px 107px;animation:orbit 12s linear infinite}@keyframes appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes orbit{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.metric,.slice,.halo{animation:none}}</style><rect x="1" y="1" width="1198" height="214" rx="14" fill="#0d1117" stroke="#30363d"/>'
-    s += t(30, 35, 'GITHUB / DATOS PÚBLICOS', 13, '#8b949e', extra='letter-spacing="2"')
-    s += '<path d="M538 28V187" stroke="#30363d"/>'
-    s += t(38, 123, repo_count, 53, '#edf1f5', '700', extra='class="metric"')
-    s += t(269, 123, len(languages), 53, '#edf1f5', '700', extra='class="metric second"')
-    s += t(40, 157, 'Repositorios propios', 16, '#8b949e')
-    s += t(270, 157, 'Lenguajes principales', 16, '#8b949e')
-    s += t(1128, 35, '↗', 27, '#a3b1bf')
-    s += t(782, 58, 'Lenguaje principal · repositorios', 17, '#c9d1d9', '600')
-    s += '<circle cx="663" cy="107" r="58" fill="none" stroke="#212830" stroke-width="16"/>'
-    circumference = 2 * math.pi * 58
-    offset = 0
-    palette = ['#98c8dc', '#91a9d8', '#b1a0d0', '#687ba2', '#9cadbc', '#63768a']
-    for i, (name, count) in enumerate(languages.most_common()):
-        color = palette[i % len(palette)]
-        length = circumference * count / total if total else 0
-        s += f'<circle class="slice" style="animation-delay:{i*.12:.2f}s" cx="663" cy="107" r="58" fill="none" stroke="{color}" stroke-width="16" stroke-dasharray="{length:.3f} {circumference-length:.3f}" stroke-dashoffset="{-offset:.3f}" transform="rotate(-90 663 107)"/>'
-        offset += length
-        yy = 90 + i * 25
-        s += f'<circle cx="788" cy="{yy-5}" r="4" fill="{color}"/>'
-        label = 'Notebooks' if name == 'Jupyter Notebook' else name
-        s += t(805, yy, label, 16, '#aebbc8')
-        s += t(1119, yy, count, 16, '#e5eaf0', '600', extra='text-anchor="end"')
-    s += '<circle class="halo" cx="663" cy="107" r="75" fill="none" stroke="url(#metric-accent)" stroke-width="1.3" stroke-dasharray="16 39" opacity=".65"/>'
-    s += t(663, 115, total, 29, '#e5eaf0', '600', extra='text-anchor="middle"')
-    s += t(32, 196, updated, 11, '#687789')
-    return s + MOTION_DECOR + '</svg>'
-
-
-def render(repositories):
+def render(repositories, theme):
+    """Una ficha por repositorio: las filas son el lenguaje principal de cada uno."""
     projects = [r for r in repositories if r['name'].lower() != OWNER.lower() and not r.get('fork', False) and not r.get('private', True)]
-    languages = Counter(r['language'] for r in projects if r.get('language'))
+    languages = Counter(r['language'] for r in projects if r.get('language')).most_common()
     updated = datetime.now(timezone(timedelta(hours=-5))).strftime('%d/%m/%Y')
-    return render_counts(len(projects), languages, updated)
+    colors = THEMES[theme]
+    height = max(190, 24 + ROW * len(languages))
+    start, end = 520, 784
+    most = max((count for _, count in languages), default=1)
+    pitch = min(30, (end - start) / most)
+    radius = min(DISC, pitch * .82) / 2
+    # Las fichas giran en ola: aparecen al llegar y se dan la vuelta al cerrar el ciclo.
+    css = ('@keyframes z{0%{transform:scaleX(0)}3%,96%{transform:none}100%{transform:scaleX(0)}}'
+           '.r{transform-box:fill-box;transform-origin:center;animation:z 12s ease-in-out infinite both}')
+    body = lettering(len(projects), 0, 112, 132, colors['on'], 800, -4)[0]
+    body += lettering('repositorios públicos', 4, 156, 24, colors['mid'], 400, .2)[0]
+    top = (height - ROW * len(languages)) / 2
+    for i, (name, count) in enumerate(languages):
+        middle = top + ROW * (i + .5)
+        label = 'Notebooks' if name == 'Jupyter Notebook' else name
+        body += lettering(label, start - 20, middle + 8, 24, colors['on'], 400, .1, 'end')[0]
+        body += lettering(count, WIDTH - 4, middle + 8, 24, colors['mid'], 600, 0, 'end')[0]
+        for n in range(count):
+            delay = n * .07 + i * .12
+            body += f'<circle class="r" style="animation-delay:{delay:.2f}s" cx="{start + pitch * (n + .5):.1f}" cy="{middle:.1f}" r="{radius:.1f}" fill="{colors["disc"]}"/>'
+    summary = ', '.join(f'{name} {count}' for name, count in languages)
+    return document(WIDTH, f'{height:g}', f'{len(projects)} repositorios públicos por lenguaje principal: {summary}. Actualizado el {updated}.', css, body)
 
 
 if __name__ == '__main__':
     data = json.loads(Path(sys.argv[1]).read_text(encoding='utf-8')) if len(sys.argv) > 1 else fetch_public_repositories()
-    result = render(data)
-    (ROOT/'assets').mkdir(parents=True, exist_ok=True)
-    (ROOT/'assets'/'metrics-display.svg').write_text(result, encoding='utf-8')
-    print('Updated assets/metrics-display.svg from public repository data.')
+    for theme in THEMES:
+        (ROOT / 'assets' / f'codigo-{theme}.svg').write_text(render(data, theme), encoding='utf-8', newline='\n')
+    print('Updated assets/codigo-*.svg from public repository data.')
