@@ -104,9 +104,13 @@ FLAMES = [
 SHIP = ['....##.##.##...', '....##.##.##...', '...............', '.##.##.##.##...', '.##.##.##.##...', '###############', '.#############.', '..###########..']
 
 
-def shop(step):
-    lines = [('######', 2), ('##########', 4), ('########', 6)]
-    return icon((SCREEN, 4, 0), *[([text], 6, row) for text, row in lines[:step]])
+LOGO = ['#.....#', '##...##', '#.#.#.#', '#..#..#', '#.....#']
+
+
+def shop(columns, underline=False):
+    """La M de puntos de la tienda se dibuja en la pantalla, de izquierda a derecha."""
+    logo = [line[:columns] for line in LOGO]
+    return icon((SCREEN, 4, 0), (logo, 8, 1), (['#######'] if underline else [], 8, 7))
 
 
 def sea(step):
@@ -116,7 +120,7 @@ def sea(step):
 
 PROJECTS = {
     'peru': ('PeruMeetsWorld', 'React', [globe(p) for p in (0, 15, 30, 45)]),
-    'matrixx': ('Matrixx Electronics', 'JavaScript', [shop(n) for n in (0, 1, 2, 3)]),
+    'matrix': ('Matrix', 'JavaScript', [shop(4), shop(7), shop(7, True), shop(0)]),
     'veterinaria': ('Veterinaria Pariona', 'JavaScript', [icon((PAW, 0, 4)), icon((PAW, 0, 4), (PAW, 12, 0)), icon((PAW, 12, 0)), icon()]),
     'polleria': ('La Chacra', 'JavaScript', [icon((flame, 6, 0)) for flame in FLAMES]),
     'exportacion': ('Exportaciones Peruanas', 'Chart.js', [sea(n) for n in range(4)]),

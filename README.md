@@ -17,14 +17,14 @@ Diario de viajes con un globo terráqueo en 3D, rutas de viaje y destinos visita
 </details>
 
 <details name="proyectos">
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-matrixx-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-matrixx-light.svg" width="94%" align="middle" alt="Matrixx Electronics"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-matrix-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/fila-matrix-light.svg" width="94%" align="middle" alt="Matrix"></picture></summary>
 <br>
 
-<a href="https://anthonylwz.github.io/Matrixx-Electronics/"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/vista-matrixx.svg" width="100%" alt="Tres pantallas de Matrixx Electronics. Pulsa para abrir el sitio."></a>
+<a href="https://anthonylwz.github.io/matrix/"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/vista-matrix.svg" width="100%" alt="Tres pantallas de Matrix. Pulsa para abrir el sitio."></a>
 
-Tienda de electrónica con buscador, categorías, ofertas y carrito de compras. HTML, CSS y JavaScript.
+Tienda de tecnología con catálogo filtrable, comparador de productos, favoritos y carrito con pedido por WhatsApp. HTML, CSS y JavaScript.
 
-<a href="https://anthonylwz.github.io/Matrixx-Electronics/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-light.svg" height="40" alt="Abrir el sitio"></picture></a> <a href="https://github.com/Anthonylwz/Matrixx-Electronics"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-repo-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-repo-light.svg" height="40" alt="Ver el código"></picture></a>
+<a href="https://anthonylwz.github.io/matrix/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-sitio-light.svg" height="40" alt="Abrir el sitio"></picture></a> <a href="https://github.com/Anthonylwz/matrix"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-repo-dark.svg"><img src="https://raw.githubusercontent.com/Anthonylwz/Anthonylwz/main/assets/boton-repo-light.svg" height="40" alt="Ver el código"></picture></a>
 
 </details>
 
